@@ -1,0 +1,350 @@
+/* ================================= */
+/* 1. SELECTOR ELEMENT */
+/* ================================= */
+
+body {
+  background-color: #f0f6ff;
+  color: #333333;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+
+  margin: 0;
+  padding: 20px;
+}
+
+/* ================================= */
+/* 2. SELECTOR CLASS: HEADER */
+/* ================================= */
+
+.header {
+  background-color: #1565c0;
+  color: white;
+
+  text-align: center;
+
+  padding: 25px;
+  margin-bottom: 20px;
+
+  border: 2px solid #0d47a1;
+}
+
+/* ================================= */
+/* 3. SELECTOR CLASS: JUDUL */
+/* ================================= */
+
+.judul {
+  color: white;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+/* ================================= */
+/* 4. SELECTOR CLASS: SECTION */
+/* ================================= */
+
+.section {
+  background-color: white;
+  color: #333333;
+
+  padding: 20px;
+  margin-bottom: 20px;
+
+  border: 1px solid #c9d8ee;
+}
+
+/* ================================= */
+/* 5. SELECTOR CLASS: JUDUL SECTION */
+/* ================================= */
+
+.judul-section {
+  color: #1565c0;
+  font-size: 24px;
+}
+
+/* ================================= */
+/* 6. SELECTOR ELEMENT: NAV */
+/* ================================= */
+
+nav {
+  background-color: #dceaff;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+/* ================================= */
+/* 7. SELECTOR ELEMENT: LINK */
+/* ================================= */
+
+a {
+  color: #0d47a1;
+  font-weight: bold;
+}
+
+/* ================================= */
+/* 8. SELECTOR ELEMENT: GAMBAR */
+/* ================================= */
+
+img {
+  border: 3px solid #1565c0;
+}
+
+/* ================================= */
+/* 9. FORM KONTAK */
+/* ================================= */
+
+.form-kontak {
+  max-width: 500px;
+  margin-top: 20px;
+}
+
+/* Mengatur setiap kelompok form */
+.form-group {
+  margin-bottom: 20px;
+}
+
+/* Mengatur label */
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+
+  font-weight: bold;
+  color: #333333;
+}
+
+/* Mengatur input dan textarea */
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+
+  border: 1px solid #c9d8ee;
+  border-radius: 6px;
+
+  box-sizing: border-box;
+}
+
+/* Mengatur area pesan */
+.form-group textarea {
+  resize: vertical;
+}
+
+/* Mengatur tombol kirim */
+.tombol-kirim {
+  background-color: #1565c0;
+  color: white;
+
+  padding: 12px 24px;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  border: none;
+  border-radius: 6px;
+
+  cursor: pointer;
+}
+
+/* Efek saat tombol diarahkan kursor */
+.tombol-kirim:hover {
+  background-color: #0d47a1;
+}
+
+/* ================================= */
+/* 10. CSS LAYOUT: FLEXBOX */
+/* PERTEMUAN 5 */
+/* ================================= */
+
+/* Mengatur menu navigasi */
+.navigasi {
+  display: flex;
+
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Menghilangkan garis bawah pada menu */
+.navigasi a {
+  text-decoration: none;
+}
+
+/* Efek saat kursor diarahkan ke menu */
+.navigasi a:hover {
+  color: #1565c0;
+}
+
+/* Mengatur Home dan Tentang Saya berdampingan */
+.intro-layout {
+  display: flex;
+
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: stretch;
+
+  gap: 20px;
+}
+
+/* Membagi ruang untuk kedua section */
+.intro-layout .section {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Mengatur gambar profil */
+.foto-profil {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ================================= */
+/* 11. CSS POSITION */
+/* PERTEMUAN 6 */
+/* ================================= */
+
+/* Menjadikan header sebagai acuan posisi */
+.header {
+  position: relative;
+}
+
+/* Mengatur badge status mahasiswa */
+.badge-status {
+  position: absolute;
+
+  top: 10px;
+  right: 10px;
+
+  background-color: white;
+  color: #1565c0;
+
+  padding: 6px 10px;
+
+  border-radius: 12px;
+
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* ================================= */
+/* 12. CSS CARD */
+/* PERTEMUAN 6 */
+/* ================================= */
+
+/* Membuat section terlihat seperti card */
+.card {
+  background-color: white;
+
+  border: 1px solid #c9d8ee;
+  border-radius: 12px;
+
+  box-shadow: 0 2px 6px rgba(13, 71, 161, 0.12);
+}
+
+/* ================================= */
+/* 13. CSS PSEUDO-CLASS :HOVER */
+/* PERTEMUAN 6 */
+/* ================================= */
+
+/* Efek saat kursor diarahkan ke card */
+.card:hover {
+  box-shadow: 0 6px 14px rgba(13, 71, 161, 0.18);
+}
+
+/* Efek saat kursor diarahkan ke link */
+a:hover {
+  color: #1565c0;
+}
+
+/* Efek saat kursor diarahkan ke tombol */
+.tombol-kirim:hover {
+  background-color: #0d47a1;
+}
+
+/* ================================= */
+/* 14. CSS PSEUDO-CLASS :FOCUS */
+/* PERTEMUAN 6 */
+/* ================================= */
+
+/* Efek ketika input sedang dipilih */
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: 2px solid #90caf9;
+  border-color: #1565c0;
+}
+
+.footer {
+  text-align: center;
+}
+
+/* ================================= */
+/* 15. RESPONSIVE WEB */
+/* PERTEMUAN 7 */
+/* ================================= */
+
+/* Tampilan untuk tablet dan smartphone */
+@media (max-width: 768px) {
+  /* Mengurangi jarak tepi halaman */
+  body {
+    padding: 10px;
+  }
+
+  /* Header menyesuaikan ukuran layar */
+  .header {
+    padding: 20px 10px;
+  }
+
+  /* Ukuran judul diperkecil */
+  .judul {
+    font-size: 26px;
+  }
+
+  /* Menu navigasi menyesuaikan layar */
+  .navigasi {
+    gap: 12px;
+    padding: 12px;
+  }
+
+  /* Home dan Tentang Saya menjadi vertikal */
+  .intro-layout {
+    flex-direction: column;
+  }
+
+  /* Section menyesuaikan lebar layar */
+  .intro-layout .section {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* Judul section diperkecil */
+  .judul-section {
+    font-size: 21px;
+  }
+
+  /* Card menyesuaikan ruang layar */
+  .section {
+    padding: 15px;
+  }
+
+  /* Form tidak melewati lebar container */
+  .form-kontak {
+    max-width: 100%;
+  }
+
+  /* Badge tetap berada di dalam header */
+  .badge-status {
+    top: 5px;
+    right: 5px;
+    font-size: 10px;
+  }
+
+  /* Footer menyesuaikan layar kecil */
+  .footer {
+    text-align: center;
+    font-size: 14px;
+  }
+}
